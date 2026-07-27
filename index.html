@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong</title>
+
+    <!-- Archivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>PONG</h1>
+
+    <div class="scoreboard">
+        <div>Jugador 1: <span id="score1">0</span></div>
+        <div>Jugador 2: <span id="score2">0</span></div>
+    </div>
+
+    <div class="instructions">
+        <strong>Controles</strong><br>
+        Jugador 1: A (Arriba) / Z (Abajo)<br>
+        Jugador 2: ↑ (Arriba) / ↓ (Abajo)
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+    <!-- Archivo JavaScript externo -->
+    <script src="script.js"></script>
+
+</body>
+</html>

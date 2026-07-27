@@ -1,0 +1,41 @@
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+/* Marcador */
+.scoreboard {
+    display: flex;
+    gap: 60px;
+    font-size: 2rem;
+    margin: 15px 0;
+}
+
+/* Instrucciones */
+.instructions {
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Canvas del juego */
+canvas {
+    background: black;
+    border: 3px solid white;
+}
